@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberPC | Магазин компьютеров</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- НАВИГАЦИЯ -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-microchip"></i>
+                <span>CYBER<span class="neon">PC</span></span>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Главная</a></li>
+                <li><a href="#catalog">Каталог</a></li>
+                <li><a href="#gaming">Игровые ПК</a></li>
+                <li><a href="#workstations">Рабочие станции</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+            
+            <div class="nav-icons">
+                <i class="fas fa-search" id="searchIcon"></i>
+                <i class="fas fa-shopping-cart" id="cartIcon">
+                    <span class="cart-count" id="cartCount">0</span>
+                </i>
+                <i class="fas fa-user" id="userIcon"></i>
+            </div>
+            
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ПОИСК -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-content">
+            <i class="fas fa-times close-search" id="closeSearch"></i>
+            <h2>Поиск компьютеров</h2>
+            <input type="text" id="searchInput" placeholder="Введите модель или характеристику...">
+            <div class="search-results" id="searchResults"></div>
+        </div>
+    </div>
+
+    <!-- КОРЗИНА -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2>Корзина</h2>
+                <i class="fas fa-times close-cart" id="closeCart"></i>
+            </div>
+            <div class="cart-items" id="cartItems"></div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Итого:</span>
+                    <span class="total-price" id="cartTotal">0 ₽</span>
+                </div>
+                <button class="btn btn-primary" id="checkoutBtn">Оформить заказ</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ГЛАВНАЯ -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Игровые компьютеры <span class="gradient">мечты</span></h1>
+                <p>Собери свой идеальный ПК с лучшими комплектующими</p>
+                <div class="hero-buttons">
+                    <a href="#catalog" class="btn btn-primary">Смотреть каталог</a>
+                    <a href="#contact" class="btn btn-outline">Получить консультацию</a>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">5000+</span>
+                    <span class="stat-label">Собранных ПК</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">24/7</span>
+                    <span class="stat-label">Поддержка</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">3 года</span>
+                    <span class="stat-label">Гарантии</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- КАТАЛОГ -->
+    <section id="catalog" class="catalog">
+        <div class="container">
+            <h2 class="section-title">Каталог компьютеров</h2>
+            
+            <div class="catalog-tabs">
+                <button class="tab-btn active" data-category="all">Все</button>
+                <button class="tab-btn" data-category="gaming">🎮 Игровые</button>
+                <button class="tab-btn" data-category="work">💼 Рабочие</button>
+                <button class="tab-btn" data-category="budget">💰 Бюджетные</button>
+            </div>
+
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </section>
+
+    <!-- ИГРОВЫЕ ПК -->
+    <section id="gaming" class="gaming">
+        <div class="container">
+            <h2 class="section-title">Игровые компьютеры</h2>
+            <div class="products-grid" id="gamingGrid"></div>
+        </div>
+    </section>
+
+    <!-- РАБОЧИЕ СТАНЦИИ -->
+    <section id="workstations" class="workstations">
+        <div class="container">
+            <h2 class="section-title">Рабочие станции</h2>
+            <div class="products-grid" id="workstationsGrid"></div>
+        </div>
+    </section>
+
+    <!-- ПРЕИМУЩЕСТВА -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Почему выбирают нас</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-truck"></i>
+                    <h3>Бесплатная доставка</h3>
+                    <p>При заказе от 50 000 ₽</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Гарантия 3 года</h3>
+                    <p>Официальная гарантия</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-cog"></i>
+                    <h3>Сборка за 24 часа</h3>
+                    <p>Бесплатная сборка</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-credit-card"></i>
+                    <h3>Рассрочка 0-0-12</h3>
+                    <p>Без переплат</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- КОНТАКТЫ -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2 class="section-title">Свяжитесь с нами</h2>
+                    
+                    <div class="info-block">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Адрес</h4>
+                            <p>Москва, ул. Компьютерная, 15</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-block">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Телефон</h4>
+                            <p>8 (800) 123-45-67</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-block">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@cyberpc.ru</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-block">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Режим работы</h4>
+                            <p>Ежедневно 10:00 - 22:00</p>
+                        </div>
+                    </div>
+                    
+                    <div class="socials">
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Остались вопросы?</h3>
+                    <form id="contactForm">
+                        <input type="text" placeholder="Ваше имя" required>
+                        <input type="tel" placeholder="Телефон" required>
+                        <input type="email" placeholder="Email" required>
+                        <textarea placeholder="Сообщение" rows="4" required></textarea>
+                        <button type="submit" class="btn btn-primary">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-microchip"></i>
+                        <span>CYBERPC</span>
+                    </div>
+                    <p>Лучшие компьютеры по лучшим ценам</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Каталог</h4>
+                    <ul>
+                        <li><a href="#catalog">Игровые ПК</a></li>
+                        <li><a href="#catalog">Рабочие станции</a></li>
+                        <li><a href="#catalog">Бюджетные ПК</a></li>
+                        <li><a href="#catalog">Комплектующие</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Информация</h4>
+                    <ul>
+                        <li><a href="#">О компании</a></li>
+                        <li><a href="#">Доставка</a></li>
+                        <li><a href="#">Оплата</a></li>
+                        <li><a href="#">Гарантия</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Подписка</h4>
+                    <p>Будьте в курсе новинок</p>
+                    <form class="subscribe-form" id="subscribeForm">
+                        <input type="email" placeholder="Ваш Email" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 CyberPC. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
